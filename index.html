@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopMind | AI Shopper Personalization Platform</title>
+
+    <meta name="description"
+        content="AI-powered shopper personalization platform using Gemini AI concepts to classify customer behavior and recommend personalized actions in real time.">
+
+    <meta name="keywords" content="ShopMind, AI, Gemini AI, Ecommerce, Personalization, HTML, CSS, JavaScript">
+
+    <meta name="author" content="Vigyanshu Pandey">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Inter:wght@300;400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="icon" type="image/png" href="./assets/Image/favicon.png">
+</head>
+
+<body>
+
+    <!-- NAV -->
+    <nav>
+        <a class="nav-logo" href="#"><span class="dot"></span>ShopMind</a>
+        <div class="nav-links">
+            <a href="#how">How it works</a>
+            <a href="#states">Shopper states</a>
+            <a href="#tool">Live demo</a>
+            <a href="#contact">Contact</a>
+        </div>
+        <a class="nav-cta" href="#contact">Hire Me</a>
+    </nav>
+
+    <!-- HERO -->
+    <section style="background: var(--surface);" class="reveal">
+        <div class="hero">
+            <div class="hero-copy">
+                <div class="hero-eyebrow">AI-powered personalization</div>
+                <h1>Know exactly<br>what <em>every shopper</em><br>needs next</h1>
+                <p class="hero-sub">ShopMind reads your session event stream and classifies shoppers in real time — so
+                    you can serve the right nudge to the right person at the exact right moment.</p>
+                <div class="hero-actions">
+                    <a class="btn-primary" href="#tool">Try the live engine</a>
+                    <a class="btn-ghost" href="#how">How it works →</a>
+                </div>
+                <div class="hero-stats">
+
+                    <div class="stat-card">
+                        <h2 class="counter" data-target="98">98%</h2>
+                        <p>Classification Accuracy</p>
+                    </div>
+
+                    <div class="stat-card">
+                        <h2>1.2s</h2>
+                        <p>Average Response</p>
+                    </div>
+
+                    <div class="stat-card">
+                        <h2>5</h2>
+                        <p>Shopper States</p>
+                    </div>
+
+                    <div class="stat-card">
+                        <h2>24/7</h2>
+                        <p>AI Engine Online</p>
+                    </div>
+
+                </div>
+            </div>
+            <div class="hero-demo">
+                <div class="demo-bar">
+                    <div class="demo-dots">
+                        <div class="demo-dot"></div>
+                        <div class="demo-dot"></div>
+                        <div class="demo-dot"></div>
+                    </div>
+                    <div class="demo-url">shopmind.ai/classify</div>
+                </div>
+                <div class="demo-body">
+                    <div class="demo-row">
+                        <span class="demo-label">Session #B07</span>
+                        <span class="state-pill" style="background:var(--purple-lt);color:var(--purple)">Comparer</span>
+                    </div>
+                    <div class="demo-label" style="margin-bottom:6px">Event stream</div>
+                    <div class="demo-events" style="margin-bottom:14px">
+                        <span class="ev">product view</span><span class="ev">price compare</span>
+                        <span class="ev">product view</span><span class="ev">filter use</span>
+                        <span class="ev">wishlist add</span><span class="ev">review read</span>
+                    </div>
+                    <div class="demo-label" style="margin-bottom:8px">Confidence</div>
+                    <div class="demo-bars">
+                        <div class="demo-bar-row"><span class="db-name">Comparer</span>
+                            <div class="db-track">
+                                <div class="db-fill" style="width:82%;background:var(--purple)"></div>
+                            </div><span class="db-pct">82%</span>
+                        </div>
+                        <div class="demo-bar-row"><span class="db-name">Browser</span>
+                            <div class="db-track">
+                                <div class="db-fill" style="width:12%;background:var(--accent)"></div>
+                            </div><span class="db-pct">12%</span>
+                        </div>
+                        <div class="demo-bar-row"><span class="db-name">Loyal customer</span>
+                            <div class="db-track">
+                                <div class="db-fill" style="width:4%;background:var(--green)"></div>
+                            </div><span class="db-pct">4%</span>
+                        </div>
+                        <div class="demo-bar-row"><span class="db-name">Cart abandoner</span>
+                            <div class="db-track">
+                                <div class="db-fill" style="width:2%;background:var(--red)"></div>
+                            </div><span class="db-pct">2%</span>
+                        </div>
+                    </div>
+                    <div class="nudge-card"
+                        style="background:var(--purple-lt);border-color:var(--purple-lt);color:var(--purple);margin-top:14px">
+                        <div class="nudge-type">Recommended nudge · show comparison</div>
+                        Surface a side-by-side product comparison widget and highlight your unique value
+                        differentiators.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WHY SHOPMIND AI -->
+    <section class="features reveal" id="features">
+
+        <div class="section-header">
+            <span class="section-tag">WHY SHOPMIND AI</span>
+            <h2>Everything you need to personalize every shopper</h2>
+            <p>
+                ShopMind uses Gemini AI to understand customer behavior,
+                classify shopper intent, and recommend the best action in real time.
+            </p>
+        </div>
+
+        <div class="features-grid">
+
+            <div class="feature-card">
+                <div class="feature-icon">🧠</div>
+                <h3>AI Behaviour Analysis</h3>
+                <p>Analyze customer actions instantly and identify shopping intent using AI.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">⚡</div>
+                <h3>Real-Time Classification</h3>
+                <p>Classify shoppers within seconds based on their browsing patterns.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">🎯</div>
+                <h3>Smart Recommendations</h3>
+                <p>Suggest personalized nudges that increase conversions automatically.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">📊</div>
+                <h3>Confidence Score</h3>
+                <p>Display AI confidence with visual indicators for better decision making.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">🔍</div>
+                <h3>Explainable AI</h3>
+                <p>Know exactly why the AI classified each shopper with clear evidence.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">🛒</div>
+                <h3>E-commerce Ready</h3>
+                <p>Designed for modern online stores with scalable AI personalization.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <hr class="full-divider">
+
+    <!-- HOW IT WORKS -->
+    <div id="how" class="reveal">
+        <div class="section">
+
+            <div class="section-header">
+
+                <span class="section-tag">HOW IT WORKS</span>
+
+                <h2>Three steps from event to action</h2>
+
+                <p>
+                    ShopMind ingests your raw session events, passes them through a
+                    Gemini-powered reasoning layer, and returns a classified state
+                    with evidence and a concrete site action.
+                </p>
+
+            </div>
+
+            <div class="how-grid">
+
+                <div class="step-card">
+                    <div class="step-icon">👤</div>
+                    <h3>User Browsing</h3>
+                    <p>User visits the store and starts interacting with products.</p>
+                </div>
+
+                <div class="step-arrow">→</div>
+
+                <div class="step-card">
+                    <div class="step-icon">📈</div>
+                    <h3>Session Events</h3>
+                    <p>Every click, search, scroll and cart action is captured.</p>
+                </div>
+
+                <div class="step-arrow">→</div>
+
+                <div class="step-card">
+                    <div class="step-icon">🤖</div>
+                    <h3>Gemini AI</h3>
+                    <p>AI analyzes the shopping behavior in real time.</p>
+                </div>
+
+                <div class="step-arrow">→</div>
+
+                <div class="step-card">
+                    <div class="step-icon">🧠</div>
+                    <h3>Classification</h3>
+                    <p>Shopper is classified into one of five behavioral states.</p>
+                </div>
+
+                <div class="step-arrow">→</div>
+
+                <div class="step-card">
+                    <div class="step-icon">🎯</div>
+                    <h3>Recommendation</h3>
+                    <p>AI suggests the perfect personalized action instantly.</p>
+                </div>
+
+                <div class="step-arrow">→</div>
+
+                <div class="step-card">
+                    <div class="step-icon">💰</div>
+                    <h3>Higher Conversion</h3>
+                    <p>Increase engagement, retention and overall sales.</p>
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+
+    <!-- SHOPPER STATES -->
+    <section class="shopper-states reveal" id="states">
+        <div class="section-header">
+            <span class="section-tag">SHOPPER STATES</span>
+            <h2>Understand every shopper instantly</h2>
+            <p>
+                Our AI recognizes five unique shopping behaviors and recommends the
+                perfect action for each customer.
+            </p>
+        </div>
+
+        <div class="states-grid">
+
+            <div class="state-card browser">
+                <div class="state-icon">🟦</div>
+                <h3>Browser</h3>
+                <p>Exploring products without strong purchase intent.</p>
+
+                <div class="state-extra">
+                    <span>Confidence : 91%</span>
+                    <span>Action : Personalize Feed</span>
+                </div>
+            </div>
+
+            <div class="state-card comparer">
+                <div class="state-icon">🟪</div>
+                <h3>Comparer</h3>
+                <p>Checking reviews, prices and alternatives.</p>
+
+                <div class="state-extra">
+                    <span>Confidence : 96%</span>
+                    <span>Action : Show Comparison</span>
+                </div>
+            </div>
+
+            <div class="state-card discount">
+                <div class="state-icon">🟨</div>
+                <h3>Discount Seeker</h3>
+                <p>Searching coupons and promotional offers.</p>
+
+                <div class="state-extra">
+                    <span>Confidence : 94%</span>
+                    <span>Action : Show Coupon</span>
+                </div>
+            </div>
+
+            <div class="state-card abandoner">
+                <div class="state-icon">🟥</div>
+                <h3>Cart Abandoner</h3>
+                <p>Leaves the cart before completing checkout.</p>
+
+                <div class="state-extra">
+                    <span>Confidence : 93%</span>
+                    <span>Action : Send Reminder</span>
+                </div>
+            </div>
+
+            <div class="state-card loyal">
+                <div class="state-icon">🟩</div>
+                <h3>Loyal Customer</h3>
+                <p>Frequent buyer with high purchase probability.</p>
+
+                <div class="state-extra">
+                    <span>Confidence : 99%</span>
+                    <span>Action : Reward Loyalty</span>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- AI INSIGHTS -->
+    <section class="dashboard-section reveal" id="dashboard">
+
+        <div class="section-header">
+            <span class="section-tag">LIVE AI INSIGHTS</span>
+
+            <h2>Real-time shopper intelligence</h2>
+
+            <p>
+                Monitor customer behaviour, AI predictions and business impact
+                with a live analytics dashboard.
+            </p>
+        </div>
+
+        <div class="dashboard-grid">
+
+            <div class="metric-card">
+                <span class="metric-label">Active Sessions</span>
+                <h2 class="counter" data-target="1248">0</h2>
+            </div>
+
+            <div class="metric-card">
+                <span class="metric-label">AI Accuracy</span>
+                <h2>98%</h2>
+            </div>
+
+            <div class="metric-card">
+                <span class="metric-label">Revenue Lift</span>
+                <h2>+18%</h2>
+            </div>
+
+            <div class="metric-card">
+                <span class="metric-label">Avg Response</span>
+                <h2>1.2s</h2>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <hr class="full-divider">
+
+    <!-- LIVE TOOL -->
+    <div id="tool" class="reveal">
+
+        <div class="section">
+
+            <div class="section-header">
+
+                <span class="section-tag">
+                    LIVE DEMO
+                </span>
+
+                <h2>
+                    Experience the AI Personalization Engine
+                </h2>
+
+                <p>
+                    Build a custom shopping session and watch Gemini AI classify
+                    shopper behaviour in real time with confidence scores,
+                    evidence and personalized recommendations.
+                </p>
+
+            </div>
+
+            <div class="tool-wrapper">
+
+                <div class="tool-topbar">
+                    <div class="tool-topbar-title">
+                        ShopMind Personalization Engine
+                    </div>
+
+                    <div class="live-badge">
+                        <span class="live-dot"></span>
+                        Live · Gemini-powered
+                    </div>
+                </div>
+
+                <div class="tool-grid">
+
+                    <!-- Sidebar -->
+
+                    <div class="tool-sidebar">
+
+                        <div class="sidebar-head">
+                            Shopper Sessions
+                        </div>
+
+                        <div class="session-list" id="sessionList"></div>
+
+                    </div>
+
+                    <!-- Main Result -->
+
+                    <div class="tool-main">
+
+                        <div class="result-area" id="resultArea">
+
+                            <div class="placeholder">
+
+                                <div class="placeholder-icon">
+                                    🤖
+                                </div>
+
+                                <div>
+
+                                    <strong>
+                                        Ready to analyze your shopper session
+                                    </strong>
+
+                                    <br><br>
+
+                                    Select one of the sample sessions or build your
+                                    own custom event stream below and click
+                                    <b>Classify</b>.
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <!-- Simulator -->
+
+                        <div class="simulator">
+
+                            <div class="sim-head">
+                                Build Your Own Shopper Journey
+                            </div>
+
+                            <div class="event-buttons" id="eventButtons"></div>
+
+                            <div class="sim-stream-label">
+                                Selected Events
+                            </div>
+
+                            <div class="sim-stream" id="simStream"></div>
+
+                            <div class="sim-actions">
+
+                                <button class="btn-classify" id="classifyBtn" onclick="classifyCustom()">
+
+                                    🚀 Analyze Session
+
+                                </button>
+
+                                <button class="btn-reset" onclick="resetStream()">
+
+                                    Reset
+
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                        <div class="loading-overlay" id="loadingOverlay" style="display:none">
+
+                            <div class="spinner"></div>
+
+                            <div class="loading-text" id="loadingText">
+
+                                🤖 Gemini AI is analyzing the shopper session...
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- CONTACT -->
+    <section class="contact-section reveal" id="contact">
+
+        <div class="section-header">
+            <span class="section-tag">GET IN TOUCH</span>
+
+            <h2>Let's Connect</h2>
+
+            <p>
+                Interested in this project or looking to collaborate?
+                Feel free to connect with me through any of the platforms below.
+            </p>
+        </div>
+
+        <div class="contact-grid">
+
+            <a href="mailto:vigyanshuofficial@gmail.com" class="contact-card">
+
+                <div class="contact-icon">
+                    <i class="fa-solid fa-envelope"></i>
+                </div>
+
+                <h3>Email</h3>
+
+                <p>vigyanshuofficial@gmail.com</p>
+
+            </a>
+
+            <a href="tel:+918810274457" class="contact-card">
+
+                <div class="contact-icon">
+                    <i class="fa-solid fa-phone"></i>
+                </div>
+
+                <h3>Phone</h3>
+
+                <p>+91 8810274457</p>
+
+            </a>
+
+            <a href="https://github.com/vigyanshucode" target="_blank" class="contact-card">
+
+                <div class="contact-icon">
+                    <i class="fa-brands fa-github"></i>
+                </div>
+
+                <h3>GitHub</h3>
+
+                <p>github.com/vigyanshucode</p>
+
+            </a>
+
+            <a href="https://www.linkedin.com/in/vigyanshu-pandey-484a28271/" target="_blank" class="contact-card">
+
+                <div class="contact-icon">
+                    <i class="fa-brands fa-linkedin"></i>
+                </div>
+
+                <h3>LinkedIn</h3>
+
+                <p>linkedin.com/in/vigyanshu-pandey-484a28271</p>
+
+            </a>
+
+            <a href="https://vigyanshucode.github.io/vigyanshu-portfolio/" target="_blank" class="contact-card">
+
+                <div class="contact-icon">
+                    <i class="fa-solid fa-globe"></i>
+                </div>
+
+                <h3>Portfolio</h3>
+
+                <p>vigyanshucode.github.io/vigyanshu-portfolio</p>
+
+            </a>
+
+        </div>
+
+    </section>
+    <!-- FOOTER -->
+    <footer class="reveal">
+
+        <div class="footer-container">
+
+            <h2 class="footer-logo">
+                <span class="footer-icon">🤖</span>
+                <span class="footer-text">ShopMind</span>
+            </h2>
+
+            <p class="footer-desc">
+                AI-powered shopper personalization platform built using
+                HTML, CSS and JavaScript with Gemini AI concepts.
+            </p>
+
+            <p class="footer-tech">
+                Designed &amp; Developed using HTML • CSS • JavaScript • Powered by Gemini AI
+            </p>
+
+            <div class="footer-links">
+
+                <a href="#features">Features</a>
+
+                <a href="#how">How It Works</a>
+
+                <a href="#states">Shopper States</a>
+
+                <a href="#tool">Live Demo</a>
+
+            </div>
+
+            <div class="footer-bottom">
+
+                <span>© 2026 ShopMind. All Rights Reserved.</span>
+
+                <span>Built by <strong>Vigyanshu Pandey</strong></span>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+    <!-- JavaScript Files -->
+    <script src="assets/js/ui.js"></script>
+    <script src="assets/js/app.js"></script>
+    <script src="assets/js/ai.js"></script>
+    <!-- Back To Top -->
+    <button id="backToTop">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+
+
+</body>
+
+</html>
